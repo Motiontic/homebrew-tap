@@ -1,29 +1,29 @@
-# Written by scripts/release.sh for uno 0.1.7; do not edit by hand.
+# Written by scripts/release.sh for uno 0.1.8; do not edit by hand.
 class Uno < Formula
   desc "Uno, the unocode coding agent for the terminal"
   homepage "https://unocode.motiontic.com"
-  version "0.1.7"
+  version "0.1.8"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.7/uno-aarch64-apple-darwin"
-      sha256 "f1077e7128c748745de491974afcfa85320b9f00911bda1f3a1732b40e0ba52d"
+      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.8/uno-aarch64-apple-darwin"
+      sha256 "4c305f7f52bfafebe6671ca2b2e0b68d11d81906060265a5d520f371f59e03ef"
     end
     on_intel do
-      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.7/uno-x86_64-apple-darwin"
-      sha256 "df02c59b29163f5f712ad9d1bc83b77d4906f5545b71c5454723d2be5052e6e3"
+      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.8/uno-x86_64-apple-darwin"
+      sha256 "0c1f6008fb25bfad88bd510dace5de7feee947da788bc5553b773901091d4bd6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.7/uno-aarch64-unknown-linux-musl"
-      sha256 "3b5dd782ddc1ee274656811838e6420e9cc585a018c889ef3d58fbb0d36dc470"
+      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.8/uno-aarch64-unknown-linux-musl"
+      sha256 "ace1a4bbf632d55868cdbc33582bd3a2297518af06406a1aa8e87f8003b532a5"
     end
     on_intel do
-      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.7/uno-x86_64-unknown-linux-musl"
-      sha256 "45800abe773a088b355c20701edaba7538cd9964cba4c9c3fcefa63d73505f29"
+      url "https://github.com/motiontic/unocode-releases/releases/download/v0.1.8/uno-x86_64-unknown-linux-musl"
+      sha256 "10cd0be2cce7bb6280d585476ad4e8de84ad8f4d2f91abf6328bc825857372dc"
     end
   end
 
